@@ -163,7 +163,7 @@ interface ILintResult {
 
   /**
    * JSONPath-style pointer as an array of keys/indices
-   * (e.g. ['declarations', 3])
+   * (e.g. ['models', 0, 'declarations', 3])
    */
   path: Array<string | number>;
 
@@ -180,7 +180,7 @@ Example output:
     "code": "camel-case-properties",
     "message": "Property 'ProductId' should be camelCase (e.g. 'myProperty')",
     "severity": "error",
-    "path": ["models", "0", "declarations", "0", "properties", "0", "name"],
+    "path": ["models", 0, "declarations", 0, "properties", 0, "name"],
     "namespace": "org.example.model"
   }
 ]
